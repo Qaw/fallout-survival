@@ -1,0 +1,39 @@
+{
+  "id": "fallout-survival",
+  "title": "Fallout - Mode survie",
+  "description": "Un mode survie pour le système Fallout",
+  "version": "#{VERSION}#",
+  "manifest": "#{MANIFEST}#",
+  "url": "#{URL}#",
+  "download": "#{DOWNLOAD}#",    
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "fallout",
+        "type": "system",
+        "manifest": "https://raw.githubusercontent.com/Muttley/foundryvtt-fallout/main/system/system.json",
+        "compatibility": {
+          "verified": "11.16.6"
+        }
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Kristov"
+    }
+  ],
+  "esmodules": ["fallout-survival.mjs"],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ]
+}
